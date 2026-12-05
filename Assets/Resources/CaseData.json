@@ -1,0 +1,95 @@
+{
+  "initialTrueFlags": [
+    "era_2024_unlocked"
+  ],
+  "eras": [
+    { "id": "ERA_2024", "year": 2024, "name": "The Present (Missing PI)", "unlock_flag": "era_2024_unlocked", "is_starting_era": true },
+    { "id": "ERA_2006", "year": 2006, "name": "The Security Guard's Era", "unlock_flag": "era_2006_unlocked", "is_starting_era": false },
+    { "id": "ERA_2016", "year": 2016, "name": "The Renovations", "unlock_flag": "era_2016_unlocked", "is_starting_era": false },
+    { "id": "ERA_2004", "year": 2004, "name": "The Art Student's Era", "unlock_flag": "era_2004_unlocked", "is_starting_era": false }
+  ],
+  "evidence": [
+    { "id": "ENV_01", "era": "ALL_ERAS", "name": "The Antique Wardrobe", "category": "environmental_anchor", "requires_flags": [], "sets_flags_on_inspect": [], "summary": "An identical antique wooden wardrobe standing in the exact same spot across every era." },
+
+    { "id": "INV_01", "era": "STARTING_INVENTORY", "name": "Redevelopment Notice & Fire Report", "category": "document", "requires_flags": [], "sets_flags_on_inspect": [], "summary": "Basement fire condemned the building; law requires locating every tenant. Mentions an unidentified homeless man in the ICU (with an old jagged hand scar) who rescued a resident." },
+    { "id": "INV_02", "era": "STARTING_INVENTORY", "name": "Unsolved Case File (Street Violence)", "category": "document", "requires_flags": [], "sets_flags_on_inspect": [], "summary": "Detective's last unsolved homicide: an unidentified man killed in recent street violence, carrying no real ID, with a fresh glass cut on his hand." },
+    { "id": "INV_03", "era": "STARTING_INVENTORY", "name": "Siblings' Unaccepted Job Offer", "category": "document", "requires_flags": [], "sets_flags_on_inspect": [], "summary": "Found in the unsolved victim's coat: two siblings offering payment to find what happened to their missing sibling [Student]." },
+    { "id": "INV_04", "era": "STARTING_INVENTORY", "name": "PI's Case Memoir", "category": "endgame_artifact", "requires_flags": ["pi_memoir_unlocked"], "sets_flags_on_inspect": [], "summary": "The dead PI's personal investigative notes; unlocks the endgame deduction-matching board." },
+
+    { "id": "24_01", "era": "ERA_2024", "name": "Old Clock Scratches", "category": "physical", "requires_flags": [], "sets_flags_on_inspect": [], "summary": "Deep, aged carvings in the grandfather clock frame referencing the year 2006." },
+    { "id": "24_02", "era": "ERA_2024", "name": "Broken Clock Glass", "category": "physical", "requires_flags": [], "sets_flags_on_inspect": [], "summary": "Freshly shattered glass shards from the clock face, speckled with dried blood." },
+    { "id": "24_03", "era": "ERA_2024", "name": "Blood Drippings", "category": "physical", "requires_flags": [], "sets_flags_on_inspect": [], "summary": "A recent trail of blood droplets leading directly from the clock to the kitchen sink." },
+    { "id": "24_04", "era": "ERA_2024", "name": "Bloody Tissues", "category": "physical", "requires_flags": [], "sets_flags_on_inspect": [], "summary": "Wadded paper tissues soaked with blood, tossed hastily in the kitchen trash." },
+    { "id": "24_05", "era": "ERA_2024", "name": "Garment Rack of Work Clothes", "category": "physical", "requires_flags": [], "sets_flags_on_inspect": [], "summary": "A rolling rack holding multiple service uniforms and disguise outfits." },
+    { "id": "24_06", "era": "ERA_2024", "name": "Proxy Lease Agreement", "category": "document", "requires_flags": [], "sets_flags_on_inspect": [], "summary": "Rental contract signed through a proxy agent, concealing the tenant's real name." },
+    { "id": "24_07", "era": "ERA_2024", "name": "Safe Contents (Gun, Fake IDs, Cash)", "category": "physical", "requires_flags": [], "sets_flags_on_inspect": [], "summary": "Contains a handgun, emergency cash, and multiple forged identification cards." },
+    { "id": "24_08", "era": "ERA_2024", "name": "Computer Password Post-it", "category": "key_item", "requires_flags": [], "sets_flags_on_inspect": ["computer_2024_unlocked"], "summary": "A sticky note inside the safe with login credentials for the desk computer." },
+    { "id": "24_09", "era": "ERA_2024", "name": "PI Contract", "category": "digital_file", "requires_flags": ["computer_2024_unlocked"], "sets_flags_on_inspect": [], "summary": "Private investigation retainer hiring the tenant to track down missing high-value artworks." },
+    { "id": "24_10", "era": "ERA_2024", "name": "Famous Artist Missing Paintings Article", "category": "digital_file", "requires_flags": ["computer_2024_unlocked"], "sets_flags_on_inspect": [], "summary": "News feature about a celebrated pseudonymous artist whose early paintings vanished around 2004." },
+    { "id": "24_11", "era": "ERA_2024", "name": "Rusty Knife", "category": "physical", "requires_flags": [], "sets_flags_on_inspect": [], "summary": "A heavily rusted kitchen/utility knife wedged beneath a squeaking floorboard." },
+    { "id": "24_12", "era": "ERA_2024", "name": "2006 Photograph Set", "category": "photograph", "requires_flags": [], "sets_flags_on_inspect": [], "summary": "Dated 2006 photos gathered by the PI showing the apartment during the Security Guard's tenancy." },
+    { "id": "24_13", "era": "ERA_2024", "name": "2016 Renovation Photograph Set", "category": "photograph", "requires_flags": [], "sets_flags_on_inspect": [], "summary": "Dated 2016 photos showing the apartment mid-remodel with torn-up floorboards and drop cloths." },
+    { "id": "24_14", "era": "ERA_2024", "name": "Writer's Published Memoir", "category": "document", "requires_flags": [], "sets_flags_on_inspect": [], "summary": "Bestselling book by a novelist who rented this 'haunted' apartment in 2016 and wrote about vivid 'drug hallucinations' after stepping inside the antique wardrobe." },
+    { "id": "24_15", "era": "ERA_2024", "name": "Half-Burnt Painting", "category": "physical", "requires_flags": [], "sets_flags_on_inspect": [], "summary": "A soot-damaged canvas salvaged from the basement fire; its dated signature corner is completely burned away." },
+
+    { "id": "06_01", "era": "ERA_2006", "name": "Bloody Knife", "category": "physical", "requires_flags": [], "sets_flags_on_inspect": [], "summary": "A kitchen/utility blade stained with fresh blood, set down on the kitchen counter." },
+    { "id": "06_02", "era": "ERA_2006", "name": "Broken Woodcarving Knife", "category": "physical", "requires_flags": [], "sets_flags_on_inspect": [], "summary": "A woodcarving tool in the trash bin with its tip snapped clean off." },
+    { "id": "06_03", "era": "ERA_2006", "name": "Wood Chippings", "category": "physical", "requires_flags": [], "sets_flags_on_inspect": [], "summary": "Fresh curls of shaved wood directly under the grandfather clock's scratches." },
+    { "id": "06_04", "era": "ERA_2006", "name": "Locked Cabinet & Gun", "category": "physical", "requires_flags": ["cabinet_2006_unlocked"], "sets_flags_on_inspect": [], "summary": "The Security Guard's personal firearm, kept locked away out of growing paranoia over the 'haunting'." },
+    { "id": "06_05", "era": "ERA_2006", "name": "Security Guard's Memo", "category": "document", "requires_flags": [], "sets_flags_on_inspect": [], "summary": "Notes detailing waking up to an intruder, chasing them out, leaving their bloody knife on the counter, and repeat eerie appearances." },
+    { "id": "06_06", "era": "ERA_2006", "name": "Gas Leak Detection Bill & Memo", "category": "document", "requires_flags": [], "sets_flags_on_inspect": [], "summary": "Inspection report confirming only a minor gas leak—ordered by the guard to check if he was hallucinating." },
+    { "id": "06_07", "era": "ERA_2006", "name": "Security Guard's Family Letter & 2004 Photos", "category": "document", "requires_flags": [], "sets_flags_on_inspect": [], "summary": "Letter from the guard's family enclosing 2004 listing photographs showing the prior tenant's paintings on the walls." },
+    { "id": "06_08", "era": "ERA_2006", "name": "Hidden Cabinet Key", "category": "key_item", "requires_flags": ["knows_bathroom_tile_location"], "sets_flags_on_inspect": ["cabinet_2006_unlocked"], "summary": "Small brass key concealed beneath a bathroom tile; opens the guard's locked gun cabinet." },
+
+    { "id": "16_01", "era": "ERA_2016", "name": "Knife Under Unfinished Floorboards", "category": "physical", "requires_flags": [], "sets_flags_on_inspect": [], "summary": "The same old knife from the kitchen, borrowed by renovation workers and left sitting between exposed joists." },
+    { "id": "16_02", "era": "ERA_2016", "name": "Exposed Bathroom Tile Key & Note", "category": "document", "requires_flags": [], "sets_flags_on_inspect": ["knows_bathroom_tile_location"], "summary": "A worker's note next to a lifted bathroom tile pointing out an old hidden cabinet key found beneath it." },
+    { "id": "16_03", "era": "ERA_2016", "name": "Electrician's Reminder Note", "category": "document", "requires_flags": [], "sets_flags_on_inspect": [], "summary": "Work order reminding the electrician to strip out the old red-light studio wiring." },
+    { "id": "16_04", "era": "ERA_2016", "name": "Writer's Drafts & Renovation Clutter", "category": "environmental_flavor", "requires_flags": [], "sets_flags_on_inspect": [], "summary": "Messy manuscript notes and drop cloths confirming the Writer's presence around the 2016 renovations." },
+
+    { "id": "04_01", "era": "ERA_2004", "name": "The Student's Knife", "category": "physical", "requires_flags": [], "sets_flags_on_inspect": [], "summary": "A distinctive kitchen/utility knife belonging to the 2004 art student." },
+    { "id": "04_02", "era": "ERA_2004", "name": "Red-Light Coded Numbers on Paintings", "category": "clue_reveal", "requires_flags": ["red_light_revealed"], "sets_flags_on_inspect": [], "summary": "Hidden combination digits painted in light-reactive pigment, visible only under red studio lighting." },
+    { "id": "04_03", "era": "ERA_2004", "name": "Piled-up Unpaid Bills", "category": "document", "requires_flags": [], "sets_flags_on_inspect": [], "summary": "Stacks of unopened overdue notices and utility bills." },
+    { "id": "04_04", "era": "ERA_2004", "name": "Student's Locked Diary", "category": "document", "requires_flags": [], "sets_flags_on_inspect": [], "summary": "Locked by a numeric combination. Once unlocked, reveals the student's identity as the famous artist, their depression, and stepping into the antique wardrobe." },
+    { "id": "04_05", "era": "ERA_2004", "name": "Dated Student Paintings (Happy to Sad)", "category": "physical", "requires_flags": [], "sets_flags_on_inspect": [], "summary": "Chronologically dated canvases shifting from bright and hopeful to bleak and abruptly unfinished." },
+    { "id": "04_06", "era": "ERA_2004", "name": "Antidepressants", "category": "physical", "requires_flags": [], "sets_flags_on_inspect": [], "summary": "Prescription antidepressant bottles prescribed to [Student]." },
+    { "id": "04_07", "era": "ERA_2004", "name": "Painting Minigame Canvas", "category": "interactive_minigame", "requires_flags": [], "sets_flags_on_inspect": [], "summary": "An unfinished canvas layered with pigments that react differently under colored light." },
+    { "id": "04_08", "era": "ERA_2004", "name": "Red Light Lamp", "category": "physical", "requires_flags": [], "sets_flags_on_inspect": [], "summary": "A darkroom-style red bulb wired into the studio—the fixture the 2016 electrician was told to remove." }
+  ],
+  "deductions": [
+    { "id": "DED_A1", "chain": "A_2006_INTRUDER", "inputs": ["24_01", "24_12"], "requires_flags": [], "conclusion": "There may be a connection to 2006 here.", "sets_flags": ["era_2006_unlocked"], "is_gate": true },
+    { "id": "DED_A2", "chain": "A_2006_INTRUDER", "inputs": ["06_02", "06_03"], "requires_flags": [], "conclusion": "Somebody carved something into the grandfather clock in 2006.", "sets_flags": [], "is_gate": false },
+    { "id": "DED_A3", "chain": "A_2006_INTRUDER", "inputs": ["06_01", "06_05"], "requires_flags": [], "conclusion": "The bloody knife on the counter must belong to the home intruder.", "sets_flags": [], "is_gate": false },
+    { "id": "DED_A4", "chain": "A_2006_INTRUDER", "inputs": ["DED_A2", "06_01"], "requires_flags": [], "conclusion": "When the woodcarving knife broke, they used this knife to finish carving—and cut themselves.", "sets_flags": [], "is_gate": false },
+    { "id": "DED_A5", "chain": "A_2006_INTRUDER", "inputs": ["DED_A4", "06_05"], "requires_flags": [], "conclusion": "It was the home intruder who carved '2006' into the grandfather clock.", "sets_flags": [], "is_gate": false },
+
+    { "id": "DED_B1", "chain": "B_2016_RENOVATIONS", "inputs": ["24_14", "24_13"], "requires_flags": [], "conclusion": "The Writer lived in this apartment around the 2016 renovations.", "sets_flags": ["era_2016_unlocked"], "is_gate": true },
+    { "id": "DED_B2", "chain": "B_2016_RENOVATIONS", "inputs": ["06_05", "06_06"], "requires_flags": [], "conclusion": "Repeated 'intruder' sightings led the guard to check for a gas leak to rule out hallucinations.", "sets_flags": [], "is_gate": false },
+    { "id": "DED_B3", "chain": "B_2016_RENOVATIONS", "inputs": ["DED_B2", "06_04"], "requires_flags": ["cabinet_2006_unlocked"], "conclusion": "Convinced the flat was genuinely haunted, the guard kept a locked gun and hid the key under a bathroom tile.", "sets_flags": [], "is_gate": false },
+
+    { "id": "DED_C1", "chain": "C_KNIFE_RED_HERRING", "inputs": ["24_11", "06_01"], "requires_flags": [], "conclusion": "The rusty knife under the floorboard is the same knife from 2006—did someone try to hide it?", "sets_flags": [], "is_gate": false },
+    { "id": "DED_C2", "chain": "C_KNIFE_RED_HERRING", "inputs": ["DED_C1", "04_01"], "requires_flags": [], "conclusion": "It was originally the 2004 student's knife—how did it end up sealed under the floor?", "sets_flags": [], "is_gate": false },
+    { "id": "DED_C3", "chain": "C_KNIFE_RED_HERRING", "inputs": ["DED_C2", "16_01"], "requires_flags": [], "conclusion": "2016 renovation workers borrowed it from the kitchen and accidentally dropped it under the floorboards. It wasn't a murder weapon.", "sets_flags": [], "is_gate": false },
+
+    { "id": "DED_D1", "chain": "D_PI_IDENTITY", "inputs": ["24_03", "24_04"], "requires_flags": [], "conclusion": "Somebody injured themselves here recently.", "sets_flags": [], "is_gate": false },
+    { "id": "DED_D2", "chain": "D_PI_IDENTITY", "inputs": ["DED_D1", "24_02"], "requires_flags": [], "conclusion": "They must have cut their hand breaking the grandfather clock glass.", "sets_flags": [], "is_gate": false },
+    { "id": "DED_D3", "chain": "D_PI_IDENTITY", "inputs": ["24_07", "24_05"], "requires_flags": [], "conclusion": "Fake IDs, a gun, and work disguises—were they a spy?", "sets_flags": [], "is_gate": false },
+    { "id": "DED_D4", "chain": "D_PI_IDENTITY", "inputs": ["DED_D3", "24_09"], "requires_flags": [], "conclusion": "Not a spy—a Private Investigator. Why were they hired?", "sets_flags": [], "is_gate": false },
+    { "id": "DED_D5", "chain": "D_PI_IDENTITY", "inputs": ["DED_D4", "24_10"], "requires_flags": [], "conclusion": "The PI was hired to track down a famous artist's missing paintings.", "sets_flags": [], "is_gate": false },
+    { "id": "DED_D6", "chain": "D_PI_IDENTITY", "inputs": ["DED_D2", "INV_02"], "requires_flags": [], "conclusion": "The fresh glass cut on the hand matches the unidentified street-violence victim from our last unsolved case.", "sets_flags": [], "is_gate": false },
+    { "id": "DED_D7", "chain": "D_PI_IDENTITY", "inputs": ["DED_D6", "24_06"], "requires_flags": [], "conclusion": "The missing proxy tenant IS our unsolved street-violence victim—the PI died before anyone knew he lived here.", "sets_flags": ["pi_identity_confirmed", "pi_memoir_unlocked"], "is_gate": true },
+
+    { "id": "DED_E1", "chain": "E_2004_DIARY", "inputs": ["24_10", "06_07"], "requires_flags": [], "conclusion": "The missing paintings were hanging right here in 2004!", "sets_flags": ["era_2004_unlocked"], "is_gate": true },
+    { "id": "DED_E2", "chain": "E_2004_DIARY", "inputs": ["04_03", "04_06"], "requires_flags": [], "conclusion": "The student was severely depressed—unable to even open their mail.", "sets_flags": [], "is_gate": false },
+    { "id": "DED_E3", "chain": "E_2004_DIARY", "inputs": ["04_05", "04_06"], "requires_flags": [], "conclusion": "The dated canvases track the student's mental decline right up to their disappearance.", "sets_flags": [], "is_gate": false },
+    { "id": "DED_E4", "chain": "E_2004_DIARY", "inputs": ["04_07", "04_08"], "requires_flags": [], "conclusion": "The paintings reveal hidden details under red light!", "sets_flags": ["red_light_revealed"], "is_gate": true },
+    { "id": "DED_E5", "chain": "E_2004_DIARY", "inputs": ["04_02", "04_04"], "requires_flags": ["red_light_revealed"], "conclusion": "The hidden red-light numbers are the combination to the student's locked diary.", "sets_flags": ["diary_2004_unlocked"], "is_gate": true },
+
+    { "id": "DED_F1", "chain": "F_GRAND_SYNTHESIS", "inputs": ["24_15", "04_05"], "requires_flags": [], "conclusion": "The half-burnt canvas matches the 2004 style—some of the missing paintings were stored in the basement during the fire.", "sets_flags": [], "is_gate": false },
+    { "id": "DED_F2", "chain": "F_GRAND_SYNTHESIS", "inputs": ["04_04", "24_10"], "requires_flags": ["diary_2004_unlocked"], "conclusion": "The vanished 2004 student IS the famous pseudonymous artist.", "sets_flags": [], "is_gate": false },
+    { "id": "DED_F3", "chain": "F_GRAND_SYNTHESIS", "inputs": ["DED_F2", "INV_03"], "requires_flags": ["diary_2004_unlocked"], "conclusion": "The siblings' unaccepted job offer was searching for the exact same artist—under their birth name.", "sets_flags": [], "is_gate": false },
+    { "id": "DED_F4", "chain": "F_GRAND_SYNTHESIS", "inputs": ["DED_A5", "DED_C2"], "requires_flags": [], "conclusion": "The panicked 2006 'intruder' who carved the clock was the time-displaced 2004 student.", "sets_flags": [], "is_gate": false },
+    { "id": "DED_F5", "chain": "F_GRAND_SYNTHESIS", "inputs": ["04_04", "24_14"], "requires_flags": ["diary_2004_unlocked"], "conclusion": "The Writer's 'drug hallucinations' were real—both tenants unknowingly traveled through time.", "sets_flags": [], "is_gate": false },
+    { "id": "DED_F6", "chain": "F_GRAND_SYNTHESIS", "inputs": ["DED_F5", "ENV_01"], "requires_flags": ["diary_2004_unlocked"], "conclusion": "The Antique Wardrobe is the physical time portal behind every disappearance and 'haunting'.", "sets_flags": [], "is_gate": false },
+    { "id": "DED_F7", "chain": "F_GRAND_SYNTHESIS", "inputs": ["DED_F4", "INV_01"], "requires_flags": ["diary_2004_unlocked"], "conclusion": "The unidentified homeless hero in the ICU (with the old hand scar) is the vanished 2004 art student!", "sets_flags": [], "is_gate": false }
+  ]
+}
